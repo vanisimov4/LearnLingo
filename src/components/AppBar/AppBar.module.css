@@ -1,0 +1,15 @@
+.header {
+  max-width: 1184px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  /* border-bottom: 1px solid #2a363b; */
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 390px;
+}

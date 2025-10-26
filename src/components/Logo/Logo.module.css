@@ -1,0 +1,11 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  /* display: inline; */
+  width: 28px;
+  height: 28px;
+}

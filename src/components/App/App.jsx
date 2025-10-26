@@ -21,7 +21,7 @@ function App() {
   return (
     <Layout className={css.wrapper}>
       <h1>Unlock your potential with the best language tutors</h1>
-      <Suspense fallback={null}>
+      <Suspense fallback={<div>Loading...</div>}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/teachers" element={<TeachersPage />} />
